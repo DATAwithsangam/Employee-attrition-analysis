@@ -163,7 +163,7 @@ The analysis provides a foundation for HR teams to:
 ```text
 HR-Employee-Attrition-Analysis/
 │
-├──Employee-Analysis
+├──HR_Attrition_Analysis.sql
 └── README.md
 ```
 
